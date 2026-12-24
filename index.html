@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Block Mapper</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <aside id="side">
+    <header>
+      <div class="row"><strong id="pname">Blocks</strong><span id="count"></span></div>
+      <input id="q" type="search" placeholder="Search blocks" aria-label="Search blocks">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="mass">
+        <button id="allon">Select all</button>
+        <button id="alloff">Deselect all</button>
+        <button id="dimon" title="Covers the selected blocks in the list with a white layer, the name stays visible">Dim selected</button>
+        <button id="dimoff" title="Removes the white layer from the selected blocks in the list">Undim selected</button>
+      </div>
+      <label class="ck" id="autol" hidden><input id="auto" type="checkbox"> Dim blocks that have a screenshot</label>
+    </header>
+    <div id="list"></div>
+  </aside>
+
+  <main id="view">
+    <div id="world"></div>
+
+    <div id="start" hidden>
+      <strong>No designs loaded yet</strong>
+      <p>Add a link to a Figma page and the app will slice it into sections.</p>
+      <button class="pri">Add a Figma link</button>
+    </div>
+
+    <div id="types" role="toolbar" aria-label="Page type"></div>
+    <div id="lang"></div>
+
+    <div id="bar">
+      <select id="pages" aria-label="Go to page"></select>
+      <button id="next" title="Mark the page as reviewed and go to the next one">Reviewed, next →</button>
+      <button id="hide" title="Hide this page and do not count its sections">Hide</button>
+      <button id="unhide" hidden title="Bring all hidden pages back to the canvas">Show hidden</button>
+      <span class="sep"></span>
+      <button id="cut" aria-pressed="false" title="Split pages into sliced sections">Sliced</button>
+      <button id="draw" aria-pressed="false" title="Draw a section with the mouse">+ Section</button>
+      <label title="Color strength over sections">Color <input id="alpha" type="range" min="8" max="60"></label>
+      <span class="sep"></span>
+      <button id="minus" aria-label="Zoom out">−</button>
+      <button id="zoom" title="Show all (Shift+1)">100%</button>
+      <button id="plus" aria-label="Zoom in">+</button>
+      <span class="sep"></span>
+      <button id="report">List</button>
+      <button id="all" title="List of blocks: choose what to export">Export list</button>
+      <button id="settings">Settings</button>
+    </div>
+
+    <div id="panel" hidden></div>
+    <div id="toast" role="status"></div>
+  </main>
+
+  <dialog id="dlg"></dialog>
+  <dialog id="bulk"></dialog>
+  <dialog id="pre" tabindex="-1"></dialog>
+  <dialog id="exp"></dialog>
+  <dialog id="set"></dialog>
+
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/recognition.js"></script>
+  <script src="js/kinds.js"></script>
+  <script src="js/page-types.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/names.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/panel.js"></script>
+  <script src="js/zip.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/export-list.js"></script>
+  <script src="js/block-list.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

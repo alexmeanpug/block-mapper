@@ -1,0 +1,434 @@
+{
+ "awards": [
+  "badges-row",
+  "logo-badges",
+  "awards-strip",
+  "trust-badges",
+  "recognition-logos",
+  "badges-bar"
+ ],
+ "caption-heading-content-stats": [
+  "why-us-stats",
+  "features-stats-images",
+  "heading-cards-stats",
+  "about-stats-grid",
+  "reasons-stats",
+  "caption-heading-stats-gallery"
+ ],
+ "content-stylized-list-cta-image": [
+  "heading-content-list-image",
+  "content-checklist-image",
+  "intro-list-image",
+  "text-list-photo",
+  "content-list-cta-image",
+  "services-list-image"
+ ],
+ "faqs": [
+  "faqs-images",
+  "accordion-gallery",
+  "questions-accordion",
+  "images-accordion",
+  "faqs-split",
+  "faqs-photo-grid"
+ ],
+ "faqs-2": [
+  "faqs-simple",
+  "faqs-centered",
+  "accordion-list",
+  "faqs-full",
+  "questions-list",
+  "faqs-gray"
+ ],
+ "footer-content-cta": [
+  "footer-cta",
+  "cta-banner",
+  "cta-box",
+  "pre-footer-cta",
+  "heading-content-cta-box",
+  "consultation-cta"
+ ],
+ "heading-content-grid": [
+  "heading-content-cards",
+  "icon-cards",
+  "services-grid",
+  "heading-icon-columns",
+  "practice-columns",
+  "three-column-cards"
+ ],
+ "heading-content-grid-2": [
+  "locations-grid",
+  "heading-cards-links",
+  "areas-grid",
+  "heading-grid-buttons",
+  "office-cards",
+  "six-column-cards"
+ ],
+ "heading-contnet-cta": [
+  "heading-content-cta",
+  "centered-content-cta",
+  "text-cta",
+  "simple-cta",
+  "intro-cta",
+  "heading-text-button"
+ ],
+ "heading-grid-content-cta": [
+  "heading-columns-cta",
+  "forms-columns-cta",
+  "three-columns-cta",
+  "heading-cards-cta",
+  "documents-grid-cta",
+  "bordered-columns-cta"
+ ],
+ "home-hero": [
+  "front-hero",
+  "hero-main",
+  "hero-image-cta",
+  "hero-full",
+  "landing-hero",
+  "hero-large"
+ ],
+ "image-content-cta": [
+  "image-text-button",
+  "split-image-content",
+  "media-content-cta",
+  "image-heading-content",
+  "side-image-cta",
+  "image-content-split"
+ ],
+ "image-content-cta-4": [
+  "image-content",
+  "careers-intro",
+  "image-text-split",
+  "image-heading-content",
+  "large-image-content",
+  "media-text"
+ ],
+ "image-slider": [
+  "gallery-slider",
+  "image-carousel",
+  "photo-slider",
+  "office-gallery",
+  "media-carousel",
+  "gallery-band"
+ ],
+ "image": [
+  "full-image",
+  "wide-image",
+  "photo-banner",
+  "single-image",
+  "image-band",
+  "media-full"
+ ],
+ "inline-form": [
+  "contact-form",
+  "form-box",
+  "case-evaluation-form",
+  "heading-form",
+  "form-card",
+  "contact-form-box"
+ ],
+ "locations": [
+  "areas-we-serve",
+  "map-content",
+  "offices-map",
+  "map-locations",
+  "map-offices-list",
+  "locations-map"
+ ],
+ "locations-3": [
+  "map-content-cta",
+  "office-map-cta",
+  "map-address-button",
+  "single-location",
+  "location-directions",
+  "map-heading-cta"
+ ],
+ "long-text": [
+  "content-section",
+  "rich-text",
+  "text-section",
+  "article-content",
+  "heading-text",
+  "wide-content"
+ ],
+ "marquee": [
+  "as-seen-in",
+  "press-logos",
+  "logo-marquee",
+  "media-logos",
+  "logo-strip",
+  "featured-in"
+ ],
+ "page-hero": [
+  "inner-hero",
+  "hero-centered",
+  "page-banner",
+  "subpage-hero",
+  "hero-heading-cta",
+  "title-hero"
+ ],
+ "post-content-image": [
+  "post-text-image",
+  "post-content-split-image",
+  "post-heading-content-image",
+  "post-media-content",
+  "post-side-image",
+  "post-image-content"
+ ],
+ "post-heading-content-links": [
+  "post-accordion",
+  "post-links-list",
+  "post-stories-list",
+  "post-case-links",
+  "post-arrow-links",
+  "post-heading-links"
+ ],
+ "post-heading-content-list": [
+  "post-checklist",
+  "post-icon-list",
+  "post-content-list",
+  "post-tick-list",
+  "post-features-list",
+  "post-list"
+ ],
+ "post-heading-cta-split-content": [
+  "post-split-content",
+  "post-heading-split-cta",
+  "post-two-column-content",
+  "post-split-cta",
+  "post-intro-split",
+  "post-columns-cta"
+ ],
+ "post-image": [
+  "post-full-image",
+  "post-wide-image",
+  "post-photo",
+  "post-featured-image",
+  "post-single-image",
+  "post-media"
+ ],
+ "post-inline-form": [
+  "post-contact-form",
+  "post-form",
+  "post-form-dark",
+  "post-case-form",
+  "post-question-form",
+  "post-form-box"
+ ],
+ "post-keytakeaways": [
+  "post-key-takeaways",
+  "post-summary",
+  "post-highlights",
+  "post-takeaways",
+  "post-key-points",
+  "post-tldr"
+ ],
+ "posts": [
+  "blog-carousel",
+  "posts-slider",
+  "latest-posts",
+  "posts-carousel",
+  "related-posts",
+  "legal-guides"
+ ],
+ "practice-areas": [
+  "practice-areas-cards",
+  "services-cards",
+  "case-types",
+  "practice-grid",
+  "icon-cards-grid",
+  "injury-types"
+ ],
+ "quote": [
+  "quote-cta",
+  "pull-quote",
+  "quote-banner",
+  "statement-cta",
+  "highlight-quote",
+  "quote-box"
+ ],
+ "raw-content": [
+  "post-content",
+  "post-text",
+  "wysiwyg",
+  "editor-content",
+  "post-rich-text",
+  "post-body"
+ ],
+ "testimonials": [
+  "testimonials-slider",
+  "reviews-carousel",
+  "client-reviews",
+  "reviews-slider",
+  "testimonials-carousel",
+  "google-reviews"
+ ],
+ "team": [
+  "team-grid",
+  "attorneys-grid",
+  "legal-team",
+  "team-cards",
+  "attorneys",
+  "heading-team"
+ ],
+ "case-study": [
+  "case-win",
+  "case-study-image",
+  "content-divider-image",
+  "featured-case",
+  "content-cta-image",
+  "case-result"
+ ],
+ "icon-grid": [
+  "practice-icon-grid",
+  "heading-icon-grid",
+  "services-icon-grid",
+  "icons-two-columns",
+  "icon-features",
+  "bordered-icon-grid"
+ ],
+ "posts-grid": [
+  "blog-grid",
+  "articles-grid",
+  "posts-archive",
+  "resources-grid",
+  "posts-list",
+  "blog-listing"
+ ],
+ "post-hero": [
+  "article-hero",
+  "blog-hero",
+  "post-title-image",
+  "single-post-hero",
+  "post-header-image",
+  "post-banner"
+ ],
+ "attorney-hero": [
+  "attorney-bio-hero",
+  "profile-hero",
+  "bio-hero",
+  "team-member-hero",
+  "image-content-hero",
+  "attorney-intro"
+ ],
+ "credentials-grid": [
+  "qualifications",
+  "attorney-credentials",
+  "heading-list-columns",
+  "education-awards",
+  "credentials-columns",
+  "credentials-list"
+ ],
+ "heading-split-content": [
+  "caption-heading-split-content",
+  "bio-section",
+  "heading-left-content",
+  "two-column-content",
+  "attorney-story",
+  "split-heading-text"
+ ],
+ "testimonials-grid": [
+  "reviews-grid",
+  "testimonials-masonry",
+  "reviews-masonry",
+  "all-testimonials",
+  "client-reviews-grid",
+  "testimonials-wall"
+ ],
+ "image-form": [
+  "contact-form-image",
+  "form-image",
+  "split-form",
+  "contact-split",
+  "image-contact-form",
+  "photo-form"
+ ],
+ "image-heading": [
+  "book-heading",
+  "image-title",
+  "guide-intro",
+  "cover-heading",
+  "download-intro",
+  "split-image-heading"
+ ],
+ "images-split": [
+  "two-images",
+  "image-pair",
+  "images-row",
+  "double-image",
+  "photo-pair",
+  "images-columns"
+ ],
+ "heading-images-cta": [
+  "consultation-images",
+  "cta-box-gallery",
+  "heading-gallery-cta",
+  "image-collage-cta",
+  "content-box-images",
+  "photo-cta"
+ ],
+ "content-image": [
+  "heading-content-image",
+  "text-image",
+  "content-split-image",
+  "content-side-image",
+  "text-photo",
+  "content-media"
+ ],
+ "long-text-image": [
+  "content-full-image",
+  "job-openings",
+  "heading-content-wide-image",
+  "text-wide-image",
+  "openings-image",
+  "article-image"
+ ],
+ "heading-content-bordered-list": [
+  "timeline",
+  "timeline-list",
+  "steps-list",
+  "process-timeline",
+  "bordered-list",
+  "heading-steps"
+ ],
+ "heading-content-split-list": [
+  "fees-list",
+  "two-column-list",
+  "heading-content-columns-list",
+  "split-checklist",
+  "pricing-details",
+  "list-columns"
+ ],
+ "widget-toc": [
+  "widget-on-this-page",
+  "widget-contents",
+  "widget-page-navigation",
+  "widget-table-of-contents",
+  "widget-anchor-links",
+  "widget-index"
+ ],
+ "widget-practice-areas": [
+  "widget-services",
+  "widget-practice-links",
+  "widget-practice-menu",
+  "widget-areas",
+  "widget-links",
+  "widget-navigation"
+ ],
+ "widget-form": [
+  "widget-contact",
+  "widget-contact-form",
+  "widget-consultation",
+  "widget-lead-form",
+  "widget-case-form",
+  "widget-cta-form"
+ ],
+ "widget-testimonial": [
+  "widget-review",
+  "widget-quote",
+  "widget-client-review",
+  "widget-google-review",
+  "widget-testimonials",
+  "widget-rating"
+ ]
+}

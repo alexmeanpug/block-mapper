@@ -1,0 +1,23 @@
+# Projects, client designs and your work: they stay only on this computer
+/data/
+/pages/
+/low/
+/tiles/
+
+# Images and archives never go to GitHub
+*.png
+*.jpg
+# except the README pictures, which show a made-up site
+!/docs/en/*.png
+*.zip
+*.log
+
+# Token and local settings
+figma-token
+.env*
+settings.local.json
+
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
